@@ -2,19 +2,21 @@
 
 ## DevOps Engineer
 
-**Kubernetes · CI/CD Automation · Cloud Infrastructure**
+**Kubernetes · CI/CD Automation · Platform Engineering · Observability**
 
-GitHub Actions와 Docker로 배포 자동화와 플랫폼 운영을 경험하고,
-Kubernetes와 AWS를 활용해 안정적인 운영 환경을 구축하고 있습니다.
+DevOps Engineer focused on CI/CD automation, Kubernetes, and container platforms.
+
+GitHub Actions, Docker, Kubernetes를 활용해 배포 자동화와 모니터링 환경을 구축하고,
+Prometheus와 Grafana로 애플리케이션과 인프라 상태를 가시화한 경험이 있습니다.
 
 <br clear="left"/>
 
 ## Tech Stack
 
-| Experienced | Learning |
+| Applied in Projects | Currently Learning |
 | :--- | :--- |
-| GitHub Actions · Docker · Git | Kubernetes · AWS · Terraform |
-| Linux · Prometheus · Grafana · Trivy | Go · .NET |
+| GitHub Actions · Docker · Kubernetes · Git | Terraform · GitOps |
+| Linux · Prometheus · Grafana · Trivy | AWS Advanced Services · Go · .NET |
 
 ### Tools
 
