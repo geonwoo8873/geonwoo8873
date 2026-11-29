@@ -1,13 +1,22 @@
-<img width="112" height="112" alt="CoffeeBean_V1_0_등장_2026-08-27-20-18-41" src="https://github.com/user-attachments/assets/b5f7abe6-3cd8-474a-a89a-3ce758c4c8f6" />
+<img width="112" height="112" align="left" alt="geonwoo8873 profile illustration" src="https://github.com/user-attachments/assets/b5f7abe6-3cd8-474a-a89a-3ce758c4c8f6" />
 
 ## 👋 ABOUT ME
 
 > **안녕하세요! 저는 DevOps에 관심이 많은 개발자 geonwoo8873입니다.**  
 > **Hi! I'm geonwoo8873, a developer with a strong interest in DevOps.**
 
-GitHub Actions 자동화 시스템을 구축 및 운영했으며, 여러 리포지토리에 걸쳐 총 438회의 워크플로우 실행과 491분의 러너(runner) 사용 시간을 기록했습니다. CI/CD, 인프라 자동화, 컨테이너 플랫폼,그리고 클라우드 운영 분야에 관심이 있습니다.
+GitHub Actions 자동화 시스템을 구축 및 운영했으며, 여러 리포지토리에 걸쳐 총 438회의 워크플로우 실행과 491분의 러너(runner) 사용 시간을 기록했습니다. CI/CD, 인프라 자동화, 컨테이너 플랫폼, 그리고 클라우드 운영 분야에 관심이 있습니다.
 
-Built and operated GitHub Actions automation used across multiple repositories with 438 workflow runs and 491 runner minutes. Interested in CI/CD, Infrastructure Automation, Container Platforms and Cloud Operations.
+Built and operated GitHub Actions automation used across multiple repositories with 438 workflow runs and 491 runner minutes. Interested in CI/CD, infrastructure automation, container platforms, and cloud operations.
+
+<br clear="left"/>
+
+### FOCUS
+
+| CI/CD & Automation | Containers & Platform | Cloud & Operations |
+| :----------------: | :------------------: | :---------------: |
+| GitHub Actions | Docker · Kubernetes | AWS |
+| Trivy · Security validation | Flyway · Stateful workloads | Prometheus · Grafana |
 
 ## CAREER
 
@@ -77,15 +86,34 @@ Built and operated GitHub Actions automation used across multiple repositories w
 
 ![My Skills](https://skillicons.dev/icons?i=go,dotnet)
 
-## PROJECT TABLE
+## PROJECTS
 
-| NAME              | STATUS  |     TYPE     | SKILL STACKS                                                           | POSITION | REPOSITORY                                                        |
-| ----------------- | :-----: | :----------: | ------------------------------------------------------------------ | :------: | ----------------------------------------------------------------- |
-| Tour Learn Collection         | Running |    Learn     | ![My Skills](https://skillicons.dev/icons?i=go,bash,powershell,terraform,mysql,github,aws) |    -     | [tour-learn-collection](https://github.com/geonwoo8873/tour-learn-collection)             |
-| Custom Repo Template | Running | Personal Project | ![My Skills](https://skillicons.dev/icons?i=bash,github,githubactions) | Maintainer | [custom-repo-template](https://github.com/geonwoo8873/custom-repo-template) |
-| Safety Management System AI Model Application | Exit | Team Project | ![My Skills](https://skillicons.dev/icons?i=python,spring,bash,docker,k8s,githubactions,mysql,github) | Maintainer  DevOps | [mini-project-demo](https://github.com/global-academy-project/mini-project-demo) / [main-project-demo](https://github.com/global-academy-project/main-project-demo) |
-| Bank System Cloud | Exit | Team Project | ![My Skills](https://skillicons.dev/icons?i=aws,js,bash,docker,k8s,github) | DevOps[`CI/CD`] | [likelion-bootcamp-project](https://github.com/geonwoo8873/likelion-bootcamp-project) |
-| Smart Waste Container | Exit | Team Project | ![My Skills](https://skillicons.dev/icons?i=c,arduino,vscode) | Dev[`PL`] | [smart-waste-container](https://github.com/geonwoo8873/smart-waste-container) |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/geonwoo8873/tour-learn-collection">
+        <img src="./asset/tour-learn-collection-banner.png" alt="Tour Learn Collection" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/global-academy-project/main-project-demo">
+        <img src="./asset/field-safety-management-service.png" alt="Industrial Safety Management AI" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/geonwoo8873/custom-repo-template">
+        <img src="./asset/custom-repo-template-banner.png" alt="Custom GitHub Repository Template" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/geonwoo8873/registry-homlab">
+        <img src="./asset/registry-homlab-banner.png" alt="Registry Homlab" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 > [!IMPORTANT]
 > * **개인 개발 프로젝트들은 현재 새로운 실험 및 적용 단계들로 향후 개발되는 기능들과 환경 구성들이 변경될 수 있습니다.**  
@@ -100,4 +128,3 @@ Built and operated GitHub Actions automation used across multiple repositories w
   height="300"
 />
 </a>
-
