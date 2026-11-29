@@ -4,6 +4,10 @@
 
 ## DevOps Engineer
 
+<a href="https://github.com/geonwoo8873">
+  <img src="./asset/branding-banner.png" alt="" />
+</a>
+
 **Kubernetes · CI/CD Automation · Platform Engineering · Observability**
 
 CI/CD 자동화, Kubernetes, 컨테이너 플랫폼을 중심으로 DevOps 엔지니어링 역량을 확장하고 있습니다.

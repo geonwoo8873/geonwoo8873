@@ -4,6 +4,10 @@
 
 ## DevOps Engineer
 
+<a href="https://github.com/geonwoo8873">
+  <img src="./asset/branding-banner.png" alt="" />
+</a>
+
 **Kubernetes · CI/CD Automation · Platform Engineering · Observability**
 
 DevOps Engineer focused on CI/CD automation, Kubernetes, and container platforms.
