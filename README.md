@@ -77,8 +77,8 @@ Prometheus와 Grafana로 애플리케이션과 인프라 상태를 가시화한 
       </ul>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/geonwoo8873/registry-homlab">
-        <img src="./asset/registry-homlab-banner.png" alt="Registry Homlab" />
+      <a href="https://github.com/geonwoo8873/registry-homelab">
+        <img src="./asset/registry-homelab-banner.png" alt="Registry Homelab" />
       </a>
       <h3>Registry Homlab</h3>
       <p><strong>Role:</strong> Infrastructure operator</p>
