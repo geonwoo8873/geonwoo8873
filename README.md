@@ -1,5 +1,7 @@
 # Geonwoo8873
 
+<p align="right"><a href="./README_KR.md">한국어</a></p>
+
 ## DevOps Engineer
 
 **Kubernetes · CI/CD Automation · Platform Engineering · Observability**
