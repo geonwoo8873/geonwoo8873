@@ -1,12 +1,12 @@
 # Geonwoo8873
 
-<p align="right"><a href="./README_KR.md">한국어</a></p>
-
-## DevOps Engineer
-
 <a href="https://github.com/geonwoo8873">
   <img src="./asset/branding-banner.png" alt="" />
 </a>
+
+<p align="right"><a href="./README_KR.md">한국어</a></p>
+
+## DevOps Engineer
 
 **Kubernetes · CI/CD Automation · Platform Engineering · Observability**
 
