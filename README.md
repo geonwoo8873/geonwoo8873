@@ -120,7 +120,7 @@ Prometheus와 Grafana로 애플리케이션과 인프라 상태를 가시화한 
 **Inbound / Quality Control**
 
 - Performed quality control and shipment inspection
-- Trained 34 temporary workers in safety and quality procedures
+- Trained 35 temporary workers in safety and quality procedures
 - Improved work processes to reduce the monthly average number of claims
 - Applied hazardous-area improvement practices to reduce internal accident risk
 
