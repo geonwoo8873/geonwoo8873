@@ -81,10 +81,10 @@ Prometheus와 Grafana를 통해 애플리케이션과 인프라 상태를 가시
       </ul>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/geonwoo8873/registry-homelab">
-        <img src="./asset/registry-homelab-banner.png" alt="Registry Homelab" />
+      <a href="https://github.com/geonwoo8873/nexus">
+        <img src="./asset/nexus-banner.png" alt="Nexus" />
       </a>
-      <h3>Registry Homelab</h3>
+      <h3>Nexus</h3>
       <p><strong>역할:</strong> 인프라 운영</p>
       <img src="https://skillicons.dev/icons?i=go,rust,dotnet,githubactions,docker,kubernetes" alt="Go Rust .NET GitHub Actions Docker Kubernetes" />
       <img src="https://skillicons.dev/icons?i=linux" alt="Linux" />
