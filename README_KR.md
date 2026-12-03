@@ -1,7 +1,7 @@
 # Geonwoo8873
 
 <a href="https://github.com/geonwoo8873">
-  <img src="./asset/branding-banner.png" alt="" />
+  <img src="./asset/branding-banner-typing-v2.gif" alt="" />
 </a>
 
 <p align="right"><a href="./README.md">English</a></p>
