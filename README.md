@@ -136,6 +136,7 @@ Prometheus와 Grafana로 애플리케이션과 인프라 상태를 가시화한 
 
 | Certification | Status |
 | :--- | :--- |
+| AWS Certified Cloud Practitioner | 📚 Preparing |
 | AWS Solutions Architect Associate | 📚 Preparing |
 | GitHub Admin | ✅ Acquired — 09/05/2026 |
 | GitHub Foundations | ✅ Acquired — 05/30/2026 |
