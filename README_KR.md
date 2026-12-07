@@ -151,6 +151,8 @@ Prometheus와 Grafana를 통해 애플리케이션과 인프라 상태를 가시
 
 ## 활동
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=geonwoo8873&theme=2)](https://git-wrapped.com/profiles/geonwoo8873?theme=2)
+
 <a href="https://www.gitanimals.org/en-US?utm_medium=image&utm_source=geonwoo8873&utm_content=farm">
   <img
     src="https://render.gitanimals.org/farms/geonwoo8873"
