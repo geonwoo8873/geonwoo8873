@@ -86,8 +86,8 @@ Prometheus와 Grafana를 통해 애플리케이션과 인프라 상태를 가시
       </a>
       <h3>Nexus</h3>
       <p><strong>역할:</strong> 인프라 운영</p>
-      <img src="https://skillicons.dev/icons?i=go,rust,dotnet,githubactions,docker,kubernetes" alt="Go Rust .NET GitHub Actions Docker Kubernetes" />
-      <img src="https://skillicons.dev/icons?i=linux" alt="Linux" />
+      <img src="https://skillicons.dev/icons?i=go,rust,dotnet,githubactions,docker,kubernetes" alt="Docker Kubernetes Linux" />
+      <img src="https://skillicons.dev/icons?i=ubuntu,postgresql," alt="Docker Kubernetes Linux" />
       <p><strong>기술:</strong> Container Registry · Networking</p>
       <p><strong>주요 성과</strong></p>
       <ul>
@@ -136,6 +136,7 @@ Prometheus와 Grafana를 통해 애플리케이션과 인프라 상태를 가시
 
 | 자격증 | 상태 |
 | :--- | :--- |
+| AWS Certified Cloud Practitioner | 📚 준비 중 |
 | AWS Solutions Architect Associate | 📚 준비 중 |
 | GitHub Admin | ✅ 취득 — 2026.09.05 |
 | GitHub Foundations | ✅ 취득 — 2026.05.30 |
