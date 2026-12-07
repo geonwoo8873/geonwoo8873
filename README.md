@@ -151,6 +151,8 @@ Credential study records: [tour-learn-collection](https://github.com/geonwoo8873
 
 ## Activity
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=geonwoo8873&theme=2)](https://git-wrapped.com/profiles/geonwoo8873?theme=2)
+
 <a href="https://www.gitanimals.org/en-US?utm_medium=image&utm_source=geonwoo8873&utm_content=farm">
   <img
     src="https://render.gitanimals.org/farms/geonwoo8873"
